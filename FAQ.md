@@ -21,9 +21,16 @@ Neo4j Enterprise Edition for Developers is limited to single-user deployment.
 
 Neo4j Desktop is available for Windows, MacOS and Linux (limited set of distributions)
 
+## Where can I find log files?
+
+```
+on Linux: ~/.config/Neo4j Desktop/log.log
+on OS X: ~/Library/Logs/Neo4j Desktop/log.log
+on Windows: %USERPROFILE%\AppData\Roaming\Neo4j Desktop\log.log
+```
+
 ## Where should users report errors/issues?
 
 For now please use the issue reporting of this github repository.
 
 For commercial customers, Zendesk is still the go-to place. 
-
