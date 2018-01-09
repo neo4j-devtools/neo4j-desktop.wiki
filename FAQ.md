@@ -29,6 +29,21 @@ on OS X: ~/Library/Logs/Neo4j Desktop/log.log
 on Windows: %USERPROFILE%\AppData\Roaming\Neo4j Desktop\log.log
 ```
 
+## Where can I find Neo4j instance files etc.?
+
+```
+on Linux: ~/.config/Neo4j Desktop/
+on OS X: ~/Library/Application Support/Neo4j Desktop/Application/
+on Windows: %USERPROFILE%\AppData\Roaming\Neo4j Desktop\
+```
+
+
+```
+on Linux: ~/.config/Neo4j Desktop/log.log
+on OS X: ~/Library/Logs/Neo4j Desktop/log.log
+on Windows: %USERPROFILE%\AppData\Roaming\Neo4j Desktop\log.log
+```
+
 ## Where should users report errors/issues?
 
 For now please use the issue reporting of this github repository.
