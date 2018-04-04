@@ -26,7 +26,8 @@ Neo4j Desktop is available for Windows, MacOS and Linux (limited set of distribu
 ```
 on Linux: ~/.config/Neo4j Desktop/log.log
 on OS X: ~/Library/Logs/Neo4j Desktop/log.log
-on Windows: %USERPROFILE%\AppData\Roaming\Neo4j Desktop\log.log
+on Windows before 1.0.19: %USERPROFILE%\AppData\Roaming\Neo4j Desktop\log.log
+on Windows after 1.0.19: %USERPROFILE%\.Neo4jDesktop\log.log
 ```
 
 ## Where can I find Neo4j instance files etc.?
@@ -34,7 +35,8 @@ on Windows: %USERPROFILE%\AppData\Roaming\Neo4j Desktop\log.log
 ```
 on Linux: ~/.config/Neo4j Desktop/
 on OS X: ~/Library/Application Support/Neo4j Desktop/Application/
-on Windows: %USERPROFILE%\AppData\Roaming\Neo4j Desktop\
+on Windows before 1.0.19: %USERPROFILE%\AppData\Roaming\Neo4j Desktop\
+on Windows after 1.0.19: %USERPROFILE%\.Neo4jDesktop\
 ```
 
 ## Where should users report errors/issues?
