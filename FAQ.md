@@ -11,7 +11,7 @@ Neo4j Desktop is a normal double-clickable application that makes it easy for an
 - An electron-shell based native application
 - A JVM to run Neo4j, [Zulu JVM](http://zulu.org)
 - Neo4j Enterprise Edition for Developers
-- GraphApps built on Neo4j (_coming soon_)
+- GraphApps built on Neo4j
 
 ## What are the limitations of the included Neo4j Enterprise Edition for Developers
 
@@ -36,7 +36,7 @@ on Windows after 1.0.19: %USERPROFILE%\.Neo4jDesktop\log.log
 on Linux: ~/.config/Neo4j Desktop/
 on OS X: ~/Library/Application Support/Neo4j Desktop/Application/
 on Windows before 1.0.19: %USERPROFILE%\AppData\Roaming\Neo4j Desktop\
-on Windows after 1.0.19: %USERPROFILE%\.Neo4jDesktop\
+on Windows after 1.0.19: %USERPROFILE%\.Neo4jDesktop\ (or any other user defined path)
 ```
 
 ## Where should users report errors/issues?
