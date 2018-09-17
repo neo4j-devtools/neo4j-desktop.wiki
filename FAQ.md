@@ -11,7 +11,7 @@ Neo4j Desktop is a normal double-clickable application that makes it easy for an
 - An electron-shell based native application
 - A JVM to run Neo4j, [Zulu JVM](http://zulu.org)
 - Neo4j Enterprise Edition for Developers
-- GraphApps built on Neo4j
+- GraphApps built on Neo4j (Neo4j Browser, Neo4j Bloom, etc.)
 
 ## What are the limitations of the included Neo4j Enterprise Edition for Developers
 
