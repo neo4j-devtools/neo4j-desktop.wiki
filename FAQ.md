@@ -39,6 +39,16 @@ on Windows before 1.0.19: %USERPROFILE%\AppData\Roaming\Neo4j Desktop\
 on Windows after 1.0.19: %USERPROFILE%\.Neo4jDesktop\ (or any other user defined path)
 ```
 
+## What public internet addresses does Neo4j Desktop reach out to, and for what reason?
+
+- captive.apple.com/hotspot-detect.html to check whether public internet access is available
+- s3-eu-west-1.amazonaws.com for software updates of Neo4j Desktop itself
+- api.github.com 
+- www.google-analytics.com for opt-in anonymous usage reporting
+- neo.jfrog.io for updates to Graph Apps
+- neo4j.com
+- dist.neo4j.org
+
 ## Where should users report errors/issues?
 
 For now please use the issue reporting of this github repository.
