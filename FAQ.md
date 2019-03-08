@@ -41,13 +41,33 @@ on Windows after 1.0.19: %USERPROFILE%\.Neo4jDesktop\ (or any other user defined
 
 ## What public internet addresses does Neo4j Desktop reach out to, and for what reason?
 
-- captive.apple.com/hotspot-detect.html to check whether public internet access is available
-- s3-eu-west-1.amazonaws.com for software updates of Neo4j Desktop itself
-- api.github.com 
-- www.google-analytics.com for opt-in anonymous usage reporting
-- neo.jfrog.io for updates to Graph Apps
-- neo4j.com
-- dist.neo4j.org
+### User identity and registration
+
+- https://neo4j-sync.auth0.com/ - User registration/sign-in
+- https://cdn.auth0.com - Auth0 configuration url
+- https://auth.neo4j.com - Check for accepted license (signed-in users)
+- https://jbp56uj7pb.execute-api.us-east-1.amazonaws.com - license key renewals
+
+### Opt-in Anonymous Usage Reporting
+
+- https://www.google-analytics.com for opt-in anonymous usage reporting
+- https://b641fde05ac6403fbf7565fe9061e40d@sentry.io/188888 - crash reporting
+- https://b641fde05ac6403fbf7565fe9061e40d:58dd210bdcdf494f9373c427bec24fbf@sentry.io/188888 - crash reporting
+
+
+### Software updates
+
+- https://api.github.com for checking available Neo4j DBMS versions
+- http://dist.neo4j.org for checking the available Neo4j Desktop versions
+- http://dist.neo4j.org.s3.amazonaws.com/ for downloading Neo4j Desktop updates
+- https://s3-eu-west-1.amazonaws.com for redirected download location
+- https://neo.jfrog.io for updates to Graph Apps
+
+### Utility 
+
+- https://captive.apple.com/hotspot-detect.html to check whether public internet access is available
+- https://api.ipify.org?format=json - Get IP address used for Karhu
+- https://neo4j.com
 
 ## Where should users report errors/issues?
 
