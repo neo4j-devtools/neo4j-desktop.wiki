@@ -71,6 +71,6 @@ on Windows after 1.0.19: %USERPROFILE%\.Neo4jDesktop\ (or any other user defined
 
 ## Where should users report errors/issues?
 
-For now please use the issue reporting of this github repository.
+For now please use the [issue reporting of this github repository](https://github.com/neo4j-apps/neo4j-desktop/issues).
 
-For commercial customers, Zendesk is still the go-to place. 
+For commercial customers, [Zendesk is still the go-to place](https://support.neo4j.com). 
