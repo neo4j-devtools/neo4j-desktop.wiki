@@ -65,7 +65,8 @@ on Windows after 1.0.19: %USERPROFILE%\.Neo4jDesktop\ (or any other user defined
 
 ### Utility 
 
-- https://captive.apple.com/hotspot-detect.html to check whether public internet access is available
+- https://captive.apple.com/hotspot-detect.html to check whether public internet access is available (pre Desktop 1.2.)
+- http://dist.neo4j.org/neo4j-desktop/win/latest.yml to check whether public internet access is available (Neo4j Desktop 1.2.0+)
 - https://api.ipify.org?format=json - Get IP address used for Karhu
 - https://neo4j.com
 
