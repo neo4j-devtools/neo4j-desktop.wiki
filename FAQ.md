@@ -61,6 +61,7 @@ on Windows after 1.0.19: %USERPROFILE%\.Neo4jDesktop\ (or any other user defined
 - http://dist.neo4j.org for checking the available Neo4j Desktop versions
 - http://dist.neo4j.org.s3.amazonaws.com/ for downloading Neo4j Desktop updates
 - https://s3-eu-west-1.amazonaws.com for redirected download location
+- https://npm-registry.neo4j.org main URL for updates to Graph Apps
 - https://neo.jfrog.io for updates to Graph Apps
 
 ### Utility 
